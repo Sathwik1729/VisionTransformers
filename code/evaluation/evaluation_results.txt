@@ -1,0 +1,14 @@
+Test Loss: 0.4727
+Test Accuracy: 84.81%
+
+Class-wise Accuracy:
+0. T-shirt/top: 79.10%
+1. Trouser: 96.80%
+2. Pullover: 80.90%
+3. Dress: 90.40%
+4. Coat: 66.10%
+5. Sandal: 91.30%
+6. Shirt: 60.60%
+7. Sneaker: 91.10%
+8. Bag: 95.70%
+9. Ankle boot: 96.10%
